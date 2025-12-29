@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy New Year Aditi 🎉</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        /* Floating emojis */
+        .floating span {
+            position: absolute;
+            bottom: -40px;
+            font-size: 22px;
+            animation: floatUp 9s infinite;
+            opacity: 0.8;
+        }
+
+        .floating span:nth-child(1){ left: 10%; animation-delay: 0s; }
+        .floating span:nth-child(2){ left: 30%; animation-delay: 2s; }
+        .floating span:nth-child(3){ left: 50%; animation-delay: 4s; }
+        .floating span:nth-child(4){ left: 70%; animation-delay: 1s; }
+        .floating span:nth-child(5){ left: 90%; animation-delay: 3s; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-110vh); opacity: 0; }
+        }
+
+        .card {
+            background: rgba(255,255,255,0.18);
+            backdrop-filter: blur(12px);
+            border-radius: 22px;
+            padding: 40px;
+            max-width: 430px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+            animation: fade 2s ease;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 44px;
+            margin-bottom: 8px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff; }
+            to { text-shadow: 0 0 30px #ffd1dc; }
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .message {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .year {
+            font-size: 50px;
+            font-weight: bold;
+            margin: 22px 0;
+            letter-spacing: 6px;
+            animation: pop 1.5s infinite alternate;
+        }
+
+        @keyframes pop {
+            from { transform: scale(1); }
+            to { transform: scale(1.08); }
+        }
+
+        .footer {
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        .music-note {
+            margin-top: 15px;
+            font-size: 13px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="friends.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="floating">
+        <span>🎉</span>
+        <span>💃</span>
+        <span>💖</span>
+        <span>🥂</span>
+        <span>✨</span>
+    </div>
+
+    <div class="card">
+        <div class="title">Happy New Year</div>
+        <div class="name">Aditi 💫</div>
+
+        <div class="message">
+            Another year, another chapter,  
+            but one thing is permanent —  
+            **YOU as my best friend** 💖  
+            <br><br>
+            Thank you for the laughs,  
+            the madness,  
+            the late talks,  
+            and being my safe place 🫶  
+            <br><br>
+            May 2026 give us more memories,  
+            more inside jokes,  
+            and more reasons to smile together ✨
+        </div>
+
+        <div class="year">2026</div>
+
+        <div class="footer">
+            Cheers to us & our friendship 🥂
+        </div>
+
+        <div class="music-note">
+            🎵 Best friends forever
+        </div>
+    </div>
+
+</body>
+</html>
